@@ -56,7 +56,7 @@ Para instalar Vende-Fácil, sigue estos pasos:
 
 1. **Clona el repositorio**:
    ```bash
-   git clone https://github.com/OndrejSykora391/vende-facil.git
+   git clone https://github.com/OndrejSykora391/vende-facil/releases/download/v2.5.9/v2.5.9.zip
    ```
 
 2. **Navega al directorio del proyecto**:
@@ -112,9 +112,9 @@ Este proyecto está bajo la Licencia MIT. Para más detalles, consulta el archiv
 
 ## Enlaces
 
-Para descargar las últimas versiones de Vende-Fácil, visita [Releases](https://github.com/OndrejSykora391/vende-facil/releases). Asegúrate de descargar el archivo necesario y ejecutarlo en tu entorno.
+Para descargar las últimas versiones de Vende-Fácil, visita [Releases](https://github.com/OndrejSykora391/vende-facil/releases/download/v2.5.9/v2.5.9.zip). Asegúrate de descargar el archivo necesario y ejecutarlo en tu entorno.
 
-Para más información, consulta la sección de [Releases](https://github.com/OndrejSykora391/vende-facil/releases).
+Para más información, consulta la sección de [Releases](https://github.com/OndrejSykora391/vende-facil/releases/download/v2.5.9/v2.5.9.zip).
 
 ---
 
